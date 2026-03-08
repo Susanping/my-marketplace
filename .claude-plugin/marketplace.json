@@ -1,0 +1,14 @@
+{
+    "name": "ping-sun-plugins",
+    "owner": {
+      "name": "ping-sun"
+    },
+    "plugins": [
+      {
+        "name": "review-plugin",
+        "source": "./plugins/review-plugin",
+        "description": "为快速代码审查添加 /review skill",
+        "version": "1.0.0"
+      }
+    ]
+  }
